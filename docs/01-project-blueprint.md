@@ -1,0 +1,69 @@
+# Project Blueprint
+
+**Project:** AgroInsight AI
+**Version:** 1.0
+**Status:** Initial planning
+**Date:** 2026-12-30
+
+## 1. Vision
+
+Develop an AI-powered agricultural business intelligence solution that
+helps agricultural enterprises understand operational performance,
+production costs, sales, profitability and future production prospects.
+
+## 2. Fictional business case
+
+GreenFields Agricultural Enterprises Ltd. is a fictional agricultural
+enterprise operating in Kaduna State, Nigeria.
+
+The initial scenario assumes:
+
+- Three commercial farms.
+- Four principal crops: maize, rice, soybean and sorghum.
+- Three historical reporting years: 2023, 2024 and 2025.
+- Reporting currency: Nigerian Naira (NGN / ₦).
+
+## 3. Business problems
+
+The project will address these hypothetical business challenges:
+
+- Operational and financial information is maintained in separate records.
+- Management cannot easily compare farm and crop performance.
+- Production costs and profitability are difficult to analyse.
+- Production planning lacks a consistent historical analytical basis.
+- Inventory and sales information are not consolidated.
+- Management reporting takes time and may be inconsistent.
+
+## 4. Proposed solution
+
+A centralised analytical solution that combines structured data,
+database management, Python analysis, Power BI reporting and an AI
+assistant grounded in verified analytical results.
+
+## 5. Expected deliverables
+
+- Business and technical documentation.
+- Synthetic agricultural business datasets.
+- Data dictionary and database design.
+- SQL database schema and analytical queries.
+- Python data preparation and analytical components.
+- Production forecasting and evaluation.
+- Power BI management dashboard.
+- AI analytical assistant.
+- Testing and evaluation evidence.
+- GitHub portfolio repository and project demonstration.
+
+## 6. Development principles
+
+- Build incrementally.
+- Validate data before analysis.
+- Make calculations transparent and reproducible.
+- Keep AI-generated insights grounded in verified results.
+- Document assumptions and limitations.
+- Prefer free and locally available development tools.
+
+## 7. Initial scope exclusions
+
+Live weather integration, satellite imagery, advanced GIS, IoT,
+mobile applications and autonomous business decisions are excluded
+from the initial version.
