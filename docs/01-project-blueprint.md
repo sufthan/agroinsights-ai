@@ -67,3 +67,23 @@ assistant grounded in verified analytical results.
 Live weather integration, satellite imagery, advanced GIS, IoT,
 mobile applications and autonomous business decisions are excluded
 from the initial version.
+## 8. Proposed farm and crop allocation
+
+The initial fictional business scenario uses the following crop
+allocation:
+
+| Farm | Principal crops |
+|---|---|
+| Farm 1 | Maize and Soybean |
+| Farm 2 | Rice and Maize |
+| Farm 3 | Sorghum, Soybean and Maize |
+
+This arrangement is a planning assumption for the synthetic dataset.
+
+Maize is cultivated across all three farms, providing an opportunity
+for comparative analysis of the same crop under different farm
+conditions.
+
+The allocation is not intended to be permanently fixed. Crop
+combinations may change between agricultural seasons, and the database
+must accommodate such changes.

@@ -50,3 +50,35 @@ The completed project should demonstrate that users can:
 5. Ask questions about analytical results and receive grounded answers.
 
 Success will be assessed through documented testing and evaluation.
+## 6. Proposed farm and crop operating arrangement
+
+The fictional enterprise will initially operate three farms with
+different crop combinations.
+
+| Farm | Crops |
+|---|---|
+| Farm 1 | Maize, Soybean |
+| Farm 2 | Rice, Maize |
+| Farm 3 | Sorghum, Soybean, Maize |
+
+This arrangement supports comparative analysis across farms and crops.
+
+Maize will provide a common crop for comparing production, yield,
+cost and profitability across all three farms.
+
+The arrangement is a baseline scenario, not a permanent restriction.
+Crop allocation may change between agricultural seasons.
+
+The system must therefore record farm-crop combinations at the
+production-record or season level rather than assume that each farm
+always cultivates the same crops.
+
+## 7. Business-analysis implications
+
+The system should support:
+
+- Comparison of the same crop across different farms.
+- Comparison of different crops within a farm.
+- Analysis of farm-level crop portfolios.
+- Identification of changes in crop allocation between seasons.
+- Analysis of production costs and profitability by farm and crop.
