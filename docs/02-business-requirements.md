@@ -111,3 +111,33 @@ The combined illustrative landholding is 630 hectares.
 Land-use and production reports must use the relevant seasonal
 cultivated area rather than automatically treating the entire
 farm landholding as cultivated.
+
+## 9. Agricultural seasons and reporting requirements
+
+The business requires reporting by both calendar year and
+agricultural season.
+
+For the initial scenario, the agricultural reporting season will
+run from 1 March to the last day of February in the following year.
+
+The system must:
+
+- Assign every agricultural season a unique identifier and label.
+- Store the season start date and end date.
+- Associate production records with the appropriate farm, crop
+  and agricultural season.
+- Record actual planting and harvesting dates.
+- Allow planting and harvesting to occur in different calendar years.
+- Preserve actual transaction dates for sales, expenses and
+  inventory movements.
+- Support calendar-year and agricultural-season reports.
+- Identify incomplete seasons and qualify comparisons involving
+  partial periods.
+
+The initial synthetic dataset covers 1 January 2023 to
+31 December 2025. The 2022/23 and 2025/26 seasons will therefore
+be partial within this dataset.
+
+Where practical, harvested inventory and subsequent sales should
+retain a traceable connection to the production season from which
+the stock originated.

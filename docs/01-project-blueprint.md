@@ -116,3 +116,37 @@ rather than invented personal names.
 
 These farm profiles are planning assumptions for the synthetic
 dataset and do not represent verified real agricultural operations.
+
+## 10. Agricultural season and reporting-period framework
+
+AgroInsight AI will distinguish agricultural seasons from calendar
+years.
+
+For the initial synthetic business scenario, an agricultural reporting
+season will run from 1 March to the last day of February in the
+following year. This is an illustrative reporting convention for
+GreenFields Agricultural Enterprises Ltd., not a universal farming
+calendar.
+
+| Season ID | Season label | Start date | End date |
+|---|---|---|---|
+| AGS-2022-23 | 2022/23 | 2022-03-01 | 2023-02-28 |
+| AGS-2023-24 | 2023/24 | 2023-03-01 | 2024-02-29 |
+| AGS-2024-25 | 2024/25 | 2024-03-01 | 2025-02-28 |
+| AGS-2025-26 | 2025/26 | 2025-03-01 | 2026-02-28 |
+
+The initial historical dataset will cover calendar dates from
+1 January 2023 to 31 December 2025.
+
+Consequently, the 2022/23 and 2025/26 seasons will be only partially
+represented within the initial dataset. These partial seasons must
+be identified clearly in reports and must not be treated as complete
+seasons.
+
+Planting and harvesting dates will be stored as actual calendar dates.
+A production cycle may cross a calendar-year boundary while remaining
+associated with one agricultural season.
+
+The system will support both calendar-year and agricultural-season
+reporting. Actual planting and harvest dates must not be artificially
+altered to fit reporting periods.
