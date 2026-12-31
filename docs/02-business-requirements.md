@@ -82,3 +82,32 @@ The system should support:
 - Analysis of farm-level crop portfolios.
 - Identification of changes in crop allocation between seasons.
 - Analysis of production costs and profitability by farm and crop.
+
+## 8. Initial farm profiles and land-use requirements
+
+The initial business scenario comprises three active farms:
+
+| Farm ID | Farm name | Location | Total land area |
+|---|---|---|---:|
+| FRM-001 | GreenFields Chikun Farm | Chikun LGA, Kaduna State | 240 hectares |
+| FRM-002 | GreenFields Igabi Farm | Igabi LGA, Kaduna State | 180 hectares |
+| FRM-003 | GreenFields Zaria Farm | Zaria LGA, Kaduna State | 210 hectares |
+
+These locations and land areas are illustrative assumptions for
+the synthetic business scenario.
+
+The system must:
+
+- Assign each farm a unique and stable identifier.
+- Store each farm's name, location, total land area and operating status.
+- Distinguish total land area from seasonal cultivated area.
+- Record cultivated area by farm, crop and agricultural season.
+- Allow crop combinations and cultivated areas to change between seasons.
+- Associate each farm with a manager identifier without requiring
+  personal names in the initial dataset.
+
+The combined illustrative landholding is 630 hectares.
+
+Land-use and production reports must use the relevant seasonal
+cultivated area rather than automatically treating the entire
+farm landholding as cultivated.

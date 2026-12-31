@@ -87,3 +87,32 @@ conditions.
 The allocation is not intended to be permanently fixed. Crop
 combinations may change between agricultural seasons, and the database
 must accommodate such changes.
+
+## 9. Initial farm profiles and operating assumptions
+
+The fictional enterprise will initially operate three active farms in
+Kaduna State, Nigeria. The following locations and land areas are
+illustrative assumptions for the synthetic business scenario.
+
+| Farm ID | Farm name | Illustrative location | Total land area |
+|---|---|---|---:|
+| FRM-001 | GreenFields Chikun Farm | Chikun LGA, Kaduna State | 240 hectares |
+| FRM-002 | GreenFields Igabi Farm | Igabi LGA, Kaduna State | 180 hectares |
+| FRM-003 | GreenFields Zaria Farm | Zaria LGA, Kaduna State | 210 hectares |
+
+The combined illustrative landholding is 630 hectares.
+
+All three farms are initially considered active.
+
+The total land area of a farm must be distinguished from the area
+cultivated during an agricultural season. Cultivated area will be
+recorded separately for each crop and season.
+
+Farm identifiers will remain stable even if crop combinations or
+cultivated areas change between seasons.
+
+Farm managers will be represented by unique manager identifiers
+rather than invented personal names.
+
+These farm profiles are planning assumptions for the synthetic
+dataset and do not represent verified real agricultural operations.
